@@ -1,0 +1,7 @@
+###未通过
+GET http://localhost:8080/companies HTTP/1.1
+
+
+###通过认证
+GET http://localhost:8080/companies HTTP/1.1
+Authorization:abcd

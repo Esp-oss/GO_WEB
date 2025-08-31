@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模板页面</title>
+
+</head>
+<body>
+    <div>数据是{{.}}</div>
+    <div>
+        {{with "JKQ"}}
+        现在数据是: {{.}}
+        {{end}}
+    </div>
+    <div>又一次是: {{.}}</div>
+</html>

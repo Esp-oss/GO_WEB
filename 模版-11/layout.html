@@ -1,0 +1,15 @@
+{{define "layout"}}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>我的网站</title>
+</head>
+<body>
+    <header>头部内容</header>
+    <main>
+        {{template "content" .}}
+    </main>
+    <footer>底部内容</footer>
+</body>
+</html>
+{{end}}
